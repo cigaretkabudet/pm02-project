@@ -1,0 +1,6 @@
+*.iso
+*.img
+*.vdi
+*.vmdk
+*.log
+*.qcow2
